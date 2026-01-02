@@ -1,0 +1,1 @@
+Built and trained a Linear Regression model in Python to forecast Zomato restaurant ratings. Achieved a mean accuracy of 83.15% and median accuracy of 83.85% on test data. Identified key predictors for the restaurant rating using correlation analysis and ANOVA tests, selecting significant variables to improve model performance.
